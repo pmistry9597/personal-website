@@ -4,11 +4,12 @@ export const projects = [
     title: 'TrackMe Fitness',
     status: ['Completed', '#34d399'],
     summary:
-      'An offline-first full-stack mobile workout tracker: Tauri + React client, Axum + Postgres server, custom background sync engine. Unifies lifting + running. Repo is private for now.',
+      'An offline-first full-stack mobile workout tracker: Tauri + React client, Axum + Postgres server, custom background sync engine. Unifies lifting + running.',
     cover: null,
     tech: [['Rust'], ['Typescript'], ['REST'], ['Security'], ['Tokio'], ['Async Rust'], ['Tauri'], ['Axum']],
     links: {
       demo: null,
+      repo: "https://github.com/pmistry9597/TrackMe-Fitness-App",
     },
     contentPath: 'content/projects/trackme-fitness.mdx',
     sections: [
@@ -37,7 +38,7 @@ export const projects = [
         id: 'demo',
         title: 'Demo',
         type: 'links',
-        body: 'Repository is private (possible future monetization). Screenshots in the project page demonstrate the running application. Deployed backend runs on Render under a custom subdomain; mobile app builds and runs on physical devices against it.',
+        body: 'Screenshots in the project page demonstrate the running application. Deployed backend runs on Render under a custom subdomain; mobile app builds and runs on physical devices against it.',
         links: [],
       },
     ],
