@@ -134,6 +134,7 @@ export default function Nav({ pathname }) {
       </Box>
 
       <SwipeableDrawer
+        disableSwipeToOpen
         anchor="right"
         open={open}
         onOpen={() => setOpen(true)}
