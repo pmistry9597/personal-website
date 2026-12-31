@@ -6,7 +6,7 @@ export const timeline = [
     subtitle: 'Travel & Personal Projects',
     location: '',
     startDate: '2025-10',
-    endDate: '2026-09',
+    endDate: '2026-12',
     description: 'Took intentional time off to travel, reset, fulfil family commitments, and explore personal interests and new engineering skills.',
     highlights: [
       'Engineered and deployed TrackMe Fitness, a full-stack, mobile, workout tracking app (see Projects)',
